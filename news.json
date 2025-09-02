@@ -1,0 +1,112 @@
+[
+  {
+    "title": "The End of the Stock Market As We Know It",
+    "description": "Startups and Wall Street giants alike are racing to turn stocks, bonds, and real estate into crypto-like tokens. We asked an expert to break down what that means for your money.",
+    "sentiment": {
+      "neg": 0.0,
+      "neu": 1.0,
+      "pos": 0.0,
+      "compound": 0.0
+    },
+    "label": "\ud83d\ude10 Neutral"
+  },
+  {
+    "title": "Wall Street\u2019s AI Bubble Is Worse Than the 1999 Dot-com Bubble, Warns a Top Economist",
+    "description": "A chief economist at investment giant Apollo says the top ten AI stocks are more detached from reality than the tech titans of the 1990s were. His chart is a stark warning that history is about to repeat itself.",
+    "sentiment": {
+      "neg": 0.144,
+      "neu": 0.796,
+      "pos": 0.06,
+      "compound": -0.624
+    },
+    "label": "\ud83d\ude1f Fear"
+  },
+  {
+    "title": "Google Joins Prime Day With Floodlight Security Camera at Its Lowest Price, Stock May Go Faster Than Expected",
+    "description": "Invest in your home security while this excellent Google Nest Cam with floodlight is 29% off.",
+    "sentiment": {
+      "neg": 0.063,
+      "neu": 0.73,
+      "pos": 0.207,
+      "compound": 0.7096
+    },
+    "label": "\ud83d\ude03 Greed"
+  },
+  {
+    "title": "Consumer spending may be up, but so is household debt, a new report from the New York Fed shows",
+    "description": "As the economy sends mixed signals with a solid stock market and consumer spending, household debt and credit card bills are also rising",
+    "sentiment": {
+      "neg": 0.137,
+      "neu": 0.757,
+      "pos": 0.106,
+      "compound": -0.3809
+    },
+    "label": "\ud83d\ude1f Fear"
+  },
+  {
+    "title": "Novice investors are told to stick with ETFs, but one market legend makes the case for stock-picking",
+    "description": "Want to try your luck investing in individual stocks? Investing legend Rob Arnott says go for it.",
+    "sentiment": {
+      "neg": 0.119,
+      "neu": 0.75,
+      "pos": 0.132,
+      "compound": -0.1154
+    },
+    "label": "\ud83d\ude1f Fear"
+  },
+  {
+    "title": "Nvidia Beats Apple to $4 Trillion Market Value",
+    "description": "Nvidia today became the first public company to hit a $4 trillion market value as shares briefly rose to $164. Stock has dropped back to around $163 per share, so the company is now hovering at the $3.9T mark.\n\n\n\n\n\n\n\nApple became the world's first $3 trillion\u2026",
+    "sentiment": {
+      "neg": 0.0,
+      "neu": 0.845,
+      "pos": 0.155,
+      "compound": 0.802
+    },
+    "label": "\ud83d\ude03 Greed"
+  },
+  {
+    "title": "The stock market's biggest bet is setting investors up for a smackdown",
+    "description": "",
+    "sentiment": {
+      "neg": 0.0,
+      "neu": 1.0,
+      "pos": 0.0,
+      "compound": 0.0
+    },
+    "label": "\ud83d\ude10 Neutral"
+  },
+  {
+    "title": "Stock market today: Dow, S&P 500, Nasdaq futures waver as Trump ratchets up trade tensions",
+    "description": "US stock futures wavered as President Trump ratcheted up trade tensions with US trade partners.",
+    "sentiment": {
+      "neg": 0.162,
+      "neu": 0.838,
+      "pos": 0.0,
+      "compound": -0.6597
+    },
+    "label": "\ud83d\ude1f Fear"
+  },
+  {
+    "title": "Federal lawyers face a very different job market",
+    "description": "Recruiters and lawyers in and outside government told BI that it's increasingly hard to move from public to private sector work.",
+    "sentiment": {
+      "neg": 0.048,
+      "neu": 0.952,
+      "pos": 0.0,
+      "compound": -0.1027
+    },
+    "label": "\ud83d\ude1f Fear"
+  },
+  {
+    "title": "Asian Penny Stocks With Market Caps Under US$2B To Consider",
+    "description": "As the global markets continue to navigate economic fluctuations, Asia's stock exchanges are capturing attention with their diverse opportunities. Penny...",
+    "sentiment": {
+      "neg": 0.0,
+      "neu": 0.918,
+      "pos": 0.082,
+      "compound": 0.3818
+    },
+    "label": "\ud83d\ude03 Greed"
+  }
+]
